@@ -1,0 +1,19 @@
+{
+  "name": "ghayashi-plugins",
+  "description": "自作のClaude Codeプラグインの目録",
+  "owner": {
+    "name": "Ginji Hayashi"
+  },
+  "plugins": [
+    {
+      "name": "courseware",
+      "description": "Quartoで学習教材サイトを作る",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/GinjiHayashi/courseware.git",
+        "path": "plugins/courseware",
+        "ref": "main"
+      }
+    }
+  ]
+}
